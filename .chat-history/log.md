@@ -1,0 +1,5 @@
+---
+- timestamp: "2026-12-12T23:49:53Z"
+- user_prompt: "@ai_logging_prompt.txt (1-22)"
+- assistant_response_summary: "Created always-apply Cursor rule .cursor/rules/chat-history-logging.mdc instructing session start reads of .chat-history/log.md and silent append-only logging after each response, with secret redaction. Created .chat-history/log.md and recorded this exchange."
+- files_affected: ".cursor/rules/chat-history-logging.mdc, .chat-history/log.md"
