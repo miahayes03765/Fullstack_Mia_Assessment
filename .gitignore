@@ -1,0 +1,16 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
