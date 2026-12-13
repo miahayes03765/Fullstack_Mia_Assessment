@@ -10,7 +10,7 @@
       "unit": "EA",
       "ridgeline_part_number": "RL171482",
       "match_method": "description",
-      "confidence": 0.92,
+      "confidence": 0.9,
       "needs_review": false,
       "flags": [],
       "note": null
@@ -22,7 +22,7 @@
       "unit": "EA",
       "ridgeline_part_number": "RL112676",
       "match_method": "description",
-      "confidence": 0.8300000000000001,
+      "confidence": 0.9,
       "needs_review": false,
       "flags": [],
       "note": null
@@ -61,10 +61,18 @@
       "confidence": null,
       "needs_review": true,
       "flags": [
+        "contextual_reference",
         "needs_human_review"
       ],
-      "note": "Refers to a previous order or an unspecified usual item. Flagged for review instead of guessed."
+      "note": "Contextual reference cannot be resolved from this RFQ alone. Requested product depends on a previous order or usual item and was not guessed. Contextual reference requires review. Unknown product requires review."
     }
   ],
-  "non_item_rows": []
+  "non_item_rows": [
+    "Hi team,",
+    "Can you quote the following for our Tempe shop? Need it by Friday if possible.",
+    "Thanks,",
+    "Luis Ortega",
+    "Purchasing, Mesa Fabrication",
+    "(480) 555-0142"
+  ]
 }

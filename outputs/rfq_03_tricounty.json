@@ -34,10 +34,13 @@
       "unit": "EA",
       "ridgeline_part_number": "RL172063",
       "match_method": "description",
-      "confidence": 0.7899999999999999,
-      "needs_review": false,
-      "flags": [],
-      "note": "same spec as line 2"
+      "confidence": 0.88,
+      "needs_review": true,
+      "flags": [
+        "contextual_reference",
+        "needs_human_review"
+      ],
+      "note": "same spec as line 2; Contextual reference to previous line: NF-220420 1\" brass ball valve FP Competitor part was not in the cross-reference. Matched from the description. Mandatory review flag requires human review."
     },
     {
       "line": 4,
@@ -61,7 +64,7 @@
       "confidence": 0.95,
       "needs_review": false,
       "flags": [],
-      "note": "1/16 thk"
+      "note": "1/16 thk Cross-reference note: check thickness"
     },
     {
       "line": 6,
@@ -97,12 +100,15 @@
       "confidence": null,
       "needs_review": true,
       "flags": [
-        "not_carried"
+        "not_carried",
+        "needs_human_review"
       ],
-      "note": "if available"
+      "note": "if available No catalog product matches the requested description and attributes. Unknown product requires review."
     }
   ],
   "non_item_rows": [
+    "Tri-County Water District - Request for Quotation",
+    "Bid # TCWD-26-117    Responses due 10/20/2026    Contact: R. Haines, (217) 555-0190",
     "Deliver to Plant 2, 4100 County Rd 9. Dock closes 2pm."
   ]
 }

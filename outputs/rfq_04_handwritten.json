@@ -13,9 +13,10 @@
       "confidence": null,
       "needs_review": true,
       "flags": [
-        "stub"
+        "stub",
+        "needs_human_review"
       ],
-      "note": "Handwritten image requires manual preview. OCR was not performed."
+      "note": "Handwritten image requires manual preview. OCR was not performed. Unsupported image preview required: handwritten or image RFQs need manual preview. OCR has not been performed. Stubbed document processing requires review."
     }
   ],
   "non_item_rows": []

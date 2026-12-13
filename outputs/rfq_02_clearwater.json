@@ -5,7 +5,7 @@
   "lines": [
     {
       "line": 1,
-      "as_written": "APX-BB-6206ZZ",
+      "as_written": "APX-BB-6206ZZ Ball bearing 6206 ZZ shielded",
       "quantity": 12,
       "unit": "EA",
       "ridgeline_part_number": "RL178907",
@@ -17,7 +17,7 @@
     },
     {
       "line": 2,
-      "as_written": "APX-VB-B55",
+      "as_written": "APX-VB-B55 V-belt B55",
       "quantity": 4,
       "unit": "EA",
       "ridgeline_part_number": "RL125203",
@@ -29,7 +29,7 @@
     },
     {
       "line": 3,
-      "as_written": "APX-HF-JIC08-90",
+      "as_written": "APX-HF-JIC08-90 JIC -08 x 1/2 NPT 90 elbow",
       "quantity": 25,
       "unit": "EA",
       "ridgeline_part_number": "RL120374",
@@ -37,25 +37,26 @@
       "confidence": 0.95,
       "needs_review": true,
       "flags": [
-        "discontinued_replaced"
+        "discontinued_replaced",
+        "needs_human_review"
       ],
-      "note": "Cross-reference points to RL150432, which is discontinued and replaced by RL120374."
+      "note": "RL150432 is discontinued and replaced by RL120374. Discontinued substitution requires review."
     },
     {
       "line": 4,
-      "as_written": "APX-FL-HE10",
+      "as_written": "APX-FL-HE10 Hyd. return element 10 micron cellulose",
       "quantity": 6,
       "unit": "EA",
       "ridgeline_part_number": "RL194646",
       "match_method": "description",
-      "confidence": 0.75,
+      "confidence": 0.88,
       "needs_review": false,
       "flags": [],
-      "note": "Not in the cross-reference sheet. Matched from the description."
+      "note": "Competitor part was not in the cross-reference. Matched from the description."
     },
     {
       "line": 5,
-      "as_written": "APX-GL-A4-L",
+      "as_written": "APX-GL-A4-L Cut resistant glove A4, Large",
       "quantity": 12,
       "unit": "PR",
       "ridgeline_part_number": "RL131850",
@@ -67,7 +68,7 @@
     },
     {
       "line": 6,
-      "as_written": "APX-BV-SS100",
+      "as_written": "APX-BV-SS100 1\" ball valve, 316 SS, full port",
       "quantity": 3,
       "unit": "EA",
       "ridgeline_part_number": "RL185180",
@@ -78,5 +79,14 @@
       "note": null
     }
   ],
-  "non_item_rows": []
+  "non_item_rows": [
+    "Clearwater Bottling Co.",
+    "2210 Industrial Pkwy, Springfield, MO 65803",
+    "REQUEST FOR QUOTATION RFQ #: CB-RFQ-2026-0418 Date: 10/06/2026 Reply by: 10/09/2026",
+    "To: Ridgeline Industrial Supply. Part numbers below are from our current supplier (Apex Industrial).",
+    "Equivalent items acceptable; please note any substitutions.",
+    "Line Supplier Part # Description Qty UOM",
+    "Ship to: Plant 1 receiving dock. Terms per contract. Buyer: Karen Ellis,",
+    "kellis@clearwaterbottling.example"
+  ]
 }

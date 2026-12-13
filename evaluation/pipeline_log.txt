@@ -1,0 +1,60 @@
+RFQ pipeline log
+
+rfq_01_email.txt format=email output=rfq_01_email.json
+  detected format email; parser format email; status ok
+  customer_id=C1003
+  rfq_id=rfq_01_email customer_id=C1003 lines=5
+  line 1: '20 ea 6204-2RS bearings' qty=20 unit=EA part=RL171482 method=description confidence=0.9 review=False flags=[]
+  line 2: '10 A42 v-belts' qty=10 unit=EA part=RL112676 method=description confidence=0.9 review=False flags=[]
+  line 3: 'RL159429 x 3' qty=3 unit=BX part=RL159429 method=ridgeline_part_number confidence=0.99 review=False flags=[]
+  line 4: '1/2-13 x 2" grade 8 hex bolts, 2 boxes' qty=2 unit=BX part=RL165435 method=description confidence=0.92 review=False flags=[]
+  line 5: 'Same grease cartridges as last order, 2 cases' qty=2 unit=CS part=None method=None confidence=None review=True flags=['contextual_reference', 'needs_human_review']
+
+rfq_02_clearwater.pdf format=pdf output=rfq_02_clearwater.json
+  detected format pdf; parser format pdf; status ok
+  customer_id=C1007
+  rfq_id=rfq_02_clearwater customer_id=C1007 lines=6
+  line 1: 'APX-BB-6206ZZ Ball bearing 6206 ZZ shielded' qty=12 unit=EA part=RL178907 method=cross_reference confidence=0.95 review=False flags=[]
+  line 2: 'APX-VB-B55 V-belt B55' qty=4 unit=EA part=RL125203 method=cross_reference confidence=0.95 review=False flags=[]
+  line 3: 'APX-HF-JIC08-90 JIC -08 x 1/2 NPT 90 elbow' qty=25 unit=EA part=RL120374 method=cross_reference confidence=0.95 review=True flags=['discontinued_replaced', 'needs_human_review']
+  line 4: 'APX-FL-HE10 Hyd. return element 10 micron cellulose' qty=6 unit=EA part=RL194646 method=description confidence=0.88 review=False flags=[]
+  line 5: 'APX-GL-A4-L Cut resistant glove A4, Large' qty=12 unit=PR part=RL131850 method=cross_reference confidence=0.95 review=False flags=[]
+  line 6: 'APX-BV-SS100 1" ball valve, 316 SS, full port' qty=3 unit=EA part=RL185180 method=cross_reference confidence=0.95 review=False flags=[]
+
+rfq_03_tricounty.xlsx format=excel output=rfq_03_tricounty.json
+  detected format excel; parser format excel; status ok
+  customer_id=C1010
+  rfq_id=rfq_03_tricounty customer_id=C1010 lines=8
+  line 1: 'NF-220418 3/4 brass ball valve FP' qty=15 unit=EA part=RL134741 method=cross_reference confidence=0.95 review=False flags=[]
+  line 2: 'NF-220420 1" brass ball valve FP' qty=10 unit=EA part=RL179507 method=cross_reference confidence=0.95 review=False flags=[]
+  line 3: 'same as above but 1/2"' qty=10 unit=EA part=RL172063 method=description confidence=0.88 review=True flags=['contextual_reference', 'needs_human_review']
+  line 4: 'NF-118203 2" flange gasket 150#' qty=40 unit=EA part=RL118373 method=cross_reference confidence=0.95 review=False flags=[]
+  line 5: 'NF-118204 3" flange gasket 150#' qty=40 unit=EA part=RL124050 method=cross_reference confidence=0.95 review=False flags=[]
+  line 6: 'NF-310077 AW46 hyd oil 5 gal' qty=6 unit=EA part=RL107944 method=cross_reference confidence=0.95 review=False flags=[]
+  line 7: 'NF-505512 20x20x2 pleated filter MERV 8' qty=4 unit=CS part=RL149009 method=cross_reference confidence=0.95 review=False flags=[]
+  line 8: 'NF-999120 Chlorine residual test kit' qty=2 unit=EA part=None method=None confidence=None review=True flags=['not_carried', 'needs_human_review']
+
+rfq_04_handwritten.png format=image output=rfq_04_handwritten.json
+  detected format image; parser format image; status unsupported
+  customer_id=None
+  rfq_id=rfq_04_handwritten customer_id=None lines=1
+  line 1: 'handwritten image RFQ' qty=None unit=None part=None method=None confidence=None review=True flags=['stub', 'needs_human_review']
+
+rfq_05_forwarded_chain.txt format=email output=rfq_05_forwarded_chain.json
+  detected format email; parser format email; status ok
+  customer_id=C1009
+  rfq_id=rfq_05_forwarded_chain customer_id=C1009 lines=3
+  line 1: '3 HP TEFC motor, 1800 rpm, 3 phase - qty 2' qty=2 unit=EA part=RL110322 method=description confidence=0.92 review=False flags=[]
+  line 2: '2" flange gaskets 150# - qty 20' qty=40 unit=EA part=RL118373 method=description confidence=0.86 review=False flags=[]
+  line 3: 'food grade grease cartridges - 3 cases' qty=3 unit=CS part=RL184696 method=description confidence=0.84 review=False flags=[]
+
+rfq_06_messy.txt format=email output=rfq_06_messy.json
+  detected format email; parser format email; status ok
+  customer_id=C1008
+  rfq_id=rfq_06_messy customer_id=C1008 lines=6
+  line 1: 'bolts 3/8 x 1 1/2 gr5 - 300 (we usually get boxes)' qty=300 unit=BX part=RL142504 method=description confidence=0.84 review=False flags=[]
+  line 2: 'nitrile gloves L - a few boxes' qty=None unit=BX part=RL153354 method=description confidence=0.84 review=True flags=['missing_quantity', 'needs_human_review']
+  line 3: 'NF-778812 x 4 (whatever you have thats equivalent)' qty=4 unit=None part=None method=None confidence=None review=True flags=['not_carried', 'needs_human_review']
+  line 4: '6205 bearings sealed qty 24' qty=24 unit=EA part=RL104165 method=description confidence=0.9 review=False flags=[]
+  line 5: 'forklift tires 18x7-8 x4' qty=4 unit=None part=None method=None confidence=None review=True flags=['not_carried', 'needs_human_review']
+  line 6: 'o-rings 214 buna' qty=None unit=PK part=RL165909 method=description confidence=0.9 review=True flags=['missing_quantity', 'needs_human_review']
