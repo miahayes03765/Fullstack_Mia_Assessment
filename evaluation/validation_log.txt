@@ -1,0 +1,152 @@
+VALIDATION valid line
+  as_written='20 ea 6204-2RS bearings'
+  description='Deep groove request'
+  quantity=20.0 unit=EA
+  part=RL171482 method=description confidence=0.9
+  valid=True review=False flags=[]
+
+VALIDATION quantity zero
+  as_written='20 ea 6204-2RS bearings'
+  description=None
+  quantity=0.0 unit=EA
+  part=RL171482 method=description confidence=0.9
+  valid=False review=True flags=['invalid_quantity', 'needs_human_review']
+  error line=1 field=quantity code=quantity_not_positive message=Quantity must be positive when present.
+
+VALIDATION quantity negative
+  as_written='RL159429 x -4'
+  description=None
+  quantity=None unit=EA
+  part=RL171482 method=description confidence=0.9
+  valid=False review=True flags=['invalid_quantity', 'needs_human_review']
+  error line=1 field=quantity code=quantity_not_positive message=Quantity must be positive when present.
+
+VALIDATION disallowed unit
+  as_written='20 ea 6204-2RS bearings'
+  description=None
+  quantity=20.0 unit=CRATE
+  part=RL171482 method=description confidence=0.9
+  valid=False review=True flags=['invalid_unit', 'needs_human_review']
+  error line=1 field=unit code=invalid_unit message=Unit 'crate' is not an allowed unit.
+
+VALIDATION unit alias
+  as_written='20 ea 6204-2RS bearings'
+  description=None
+  quantity=20.0 unit=BX
+  part=RL171482 method=description confidence=0.9
+  valid=True review=False flags=[]
+
+VALIDATION invalid match method
+  as_written='20 ea 6204-2RS bearings'
+  description=None
+  quantity=20.0 unit=EA
+  part=RL171482 method=None confidence=0.9
+  valid=False review=True flags=['invalid_match_method', 'needs_human_review']
+  error line=1 field=match_method code=invalid_match_method message=Match method 'guess' is not allowed.
+
+VALIDATION confidence above 1
+  as_written='20 ea 6204-2RS bearings'
+  description=None
+  quantity=20.0 unit=EA
+  part=RL171482 method=description confidence=None
+  valid=False review=True flags=['invalid_confidence', 'needs_human_review']
+  error line=1 field=confidence code=invalid_confidence message=Confidence must be between 0 and 1 when present.
+
+VALIDATION unknown values
+  as_written='20 ea 6204-2RS bearings'
+  description=None
+  quantity=None unit=None
+  part=None method=None confidence=None
+  valid=True review=True flags=['missing_quantity']
+
+VALIDATION ambiguous quantity
+  as_written='nitrile gloves L - a few boxes'
+  description=None
+  quantity=None unit=BX
+  part=RL171482 method=description confidence=0.9
+  valid=False review=True flags=['ambiguous_quantity', 'needs_human_review']
+  error line=1 field=quantity code=ambiguous_quantity message=Quantity is ambiguous and was left null.
+
+VALIDATION invalid lines retained
+  count=3 numbers=[1, 2, 3] valid=False
+  line 1: '20 ea 6204-2RS bearings' errors=[] flags=[]
+  line 2: 'bad unit line' errors=['invalid_unit', 'quantity_not_positive'] flags=['invalid_unit', 'needs_human_review', 'invalid_quantity']
+  line 3: 'RL159429 x 3' errors=[] flags=[]
+
+REVIEW above threshold
+  as_written='20 ea 6204-2RS bearings'
+  confidence=0.9 threshold=0.8 below=False
+  mandatory=False needs_review=False guaranteed_correct=False
+  flags=[]
+  reasons=[]
+
+REVIEW below threshold
+  as_written='20 ea 6204-2RS bearings'
+  confidence=0.79 threshold=0.8 below=True
+  mandatory=False needs_review=True guaranteed_correct=False
+  flags=['low_confidence', 'needs_human_review']
+  reasons=['Confidence 0.79 is below the 0.80 review threshold.']
+
+REVIEW custom threshold 0.90
+  as_written='20 ea 6204-2RS bearings'
+  confidence=0.85 threshold=0.9 below=True
+  mandatory=False needs_review=True guaranteed_correct=False
+  flags=['low_confidence', 'needs_human_review']
+  reasons=['Confidence 0.85 is below the 0.90 review threshold.']
+
+REVIEW discontinued override
+  as_written='20 ea 6204-2RS bearings'
+  confidence=0.99 threshold=0.8 below=False
+  mandatory=True needs_review=True guaranteed_correct=False
+  flags=['discontinued_replaced', 'needs_human_review']
+  reasons=['Discontinued substitution requires review.']
+
+REVIEW missing quantity
+  as_written='o-rings 214 buna'
+  confidence=0.9 threshold=0.8 below=False
+  mandatory=True needs_review=True guaranteed_correct=False
+  flags=['missing_quantity', 'needs_human_review']
+  reasons=['Missing quantity requires review.']
+
+REVIEW ambiguous quantity
+  as_written='nitrile gloves L - a few boxes'
+  confidence=0.9 threshold=0.8 below=False
+  mandatory=True needs_review=True guaranteed_correct=False
+  flags=['missing_quantity', 'ambiguous_quantity', 'needs_human_review']
+  reasons=['Ambiguous quantity requires review.']
+
+REVIEW unknown product
+  as_written='NF-999120 Chlorine residual test kit'
+  confidence=None threshold=0.8 below=False
+  mandatory=True needs_review=True guaranteed_correct=False
+  flags=['not_carried', 'needs_human_review']
+  reasons=['Unknown product requires review.']
+
+REVIEW missing critical attributes
+  as_written='6204 bearings'
+  confidence=None threshold=0.8 below=False
+  mandatory=True needs_review=True guaranteed_correct=False
+  flags=['ambiguous_match', 'missing_critical_attribute', 'needs_human_review']
+  reasons=['Missing critical product attributes require review.', 'Ambiguous match requires review.', 'Unknown product requires review.']
+
+REVIEW conflicting specifications
+  as_written='20 ea 6204-2RS bearings'
+  confidence=0.95 threshold=0.8 below=False
+  mandatory=True needs_review=True guaranteed_correct=False
+  flags=['conflicting_specification', 'needs_human_review']
+  reasons=['Conflicting specifications require review.']
+
+REVIEW stubbed document
+  as_written='handwritten image RFQ'
+  confidence=None threshold=0.8 below=False
+  mandatory=True needs_review=True guaranteed_correct=False
+  flags=['stub', 'needs_human_review']
+  reasons=['Stubbed document processing requires review.']
+
+REVIEW confidence 1.0 is not a guarantee
+  as_written='20 ea 6204-2RS bearings'
+  confidence=1.0 threshold=0.8 below=False
+  mandatory=False needs_review=False guaranteed_correct=False
+  flags=[]
+  reasons=[]
+

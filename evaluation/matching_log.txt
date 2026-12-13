@@ -1,0 +1,42 @@
+RFQ matching log
+
+RFQ rfq_01_email
+  line 1: '20 ea 6204-2RS bearings' part=RL171482 method=description confidence=0.9 review=False flags=[] note=None
+  line 2: '10 A42 v-belts' part=RL112676 method=description confidence=0.9 review=False flags=[] note=None
+  line 3: 'RL159429 x 3' part=RL159429 method=ridgeline_part_number confidence=0.99 review=False flags=[] note=None
+  line 4: '1/2-13 x 2" grade 8 hex bolts, 2 boxes' part=RL165435 method=description confidence=0.92 review=False flags=[] note=None
+  line 5: 'Same grease cartridges as last order, 2 cases' part=None method=None confidence=None review=True flags=['contextual_reference', 'needs_human_review'] note='Contextual reference cannot be resolved from this RFQ alone. Requested product depends on a previous order or usual item and was not guessed.'
+
+RFQ rfq_02_clearwater
+  line 1: 'APX-BB-6206ZZ Ball bearing 6206 ZZ shielded' part=RL178907 method=cross_reference confidence=0.95 review=False flags=[] note=None
+  line 2: 'APX-VB-B55 V-belt B55' part=RL125203 method=cross_reference confidence=0.95 review=False flags=[] note=None
+  line 3: 'APX-HF-JIC08-90 JIC -08 x 1/2 NPT 90 elbow' part=RL120374 method=cross_reference confidence=0.95 review=True flags=['discontinued_replaced'] note='RL150432 is discontinued and replaced by RL120374.'
+  line 4: 'APX-FL-HE10 Hyd. return element 10 micron cellulose' part=RL194646 method=description confidence=0.88 review=False flags=[] note='Competitor part was not in the cross-reference. Matched from the description.'
+  line 5: 'APX-GL-A4-L Cut resistant glove A4, Large' part=RL131850 method=cross_reference confidence=0.95 review=False flags=[] note=None
+  line 6: 'APX-BV-SS100 1" ball valve, 316 SS, full port' part=RL185180 method=cross_reference confidence=0.95 review=False flags=[] note=None
+
+RFQ rfq_03_tricounty
+  line 1: 'NF-220418 3/4 brass ball valve FP' part=RL134741 method=cross_reference confidence=0.95 review=False flags=[] note=None
+  line 2: 'NF-220420 1" brass ball valve FP' part=RL179507 method=cross_reference confidence=0.95 review=False flags=[] note=None
+  line 3: 'same as above but 1/2"' part=RL172063 method=description confidence=0.88 review=True flags=['contextual_reference'] note='same spec as line 2; Contextual reference to previous line: NF-220420 1" brass ball valve FP Competitor part was not in the cross-reference. Matched from the description.'
+  line 4: 'NF-118203 2" flange gasket 150#' part=RL118373 method=cross_reference confidence=0.95 review=False flags=[] note=None
+  line 5: 'NF-118204 3" flange gasket 150#' part=RL124050 method=cross_reference confidence=0.95 review=False flags=[] note='1/16 thk Cross-reference note: check thickness'
+  line 6: 'NF-310077 AW46 hyd oil 5 gal' part=RL107944 method=cross_reference confidence=0.95 review=False flags=[] note=None
+  line 7: 'NF-505512 20x20x2 pleated filter MERV 8' part=RL149009 method=cross_reference confidence=0.95 review=False flags=[] note='cs of 12'
+  line 8: 'NF-999120 Chlorine residual test kit' part=None method=None confidence=None review=True flags=['not_carried', 'needs_human_review'] note='if available No catalog product matches the requested description and attributes.'
+
+RFQ rfq_04_handwritten
+  line 1: 'handwritten image RFQ' part=None method=None confidence=None review=True flags=['stub'] note='Handwritten image requires manual preview. OCR was not performed. Unsupported image preview required: handwritten or image RFQs need manual preview. OCR has not been performed.'
+
+RFQ rfq_05_forwarded_chain
+  line 1: '3 HP TEFC motor, 1800 rpm, 3 phase - qty 2' part=RL110322 method=description confidence=0.92 review=False flags=[] note='Later instruction changes the motor from 3 HP to 5 HP. Original line text is preserved.'
+  line 2: '2" flange gaskets 150# - qty 20' part=RL118373 method=description confidence=0.86 review=False flags=[] note='Later instruction changes the gasket quantity to 40. Original line text is preserved.'
+  line 3: 'food grade grease cartridges - 3 cases' part=RL184696 method=description confidence=0.84 review=False flags=[] note=None
+
+RFQ rfq_06_messy
+  line 1: 'bolts 3/8 x 1 1/2 gr5 - 300 (we usually get boxes)' part=RL142504 method=description confidence=0.84 review=False flags=[] note=None
+  line 2: 'nitrile gloves L - a few boxes' part=RL153354 method=description confidence=0.84 review=True flags=['missing_quantity', 'needs_human_review'] note='Quantity is not a reliable number and was left empty.'
+  line 3: 'NF-778812 x 4 (whatever you have thats equivalent)' part=None method=None confidence=None review=True flags=['not_carried', 'needs_human_review'] note='No catalog product matches the requested description and attributes.'
+  line 4: '6205 bearings sealed qty 24' part=RL104165 method=description confidence=0.9 review=False flags=[] note=None
+  line 5: 'forklift tires 18x7-8 x4' part=None method=None confidence=None review=True flags=['not_carried', 'needs_human_review'] note='No catalog product matches the requested description and attributes.'
+  line 6: 'o-rings 214 buna' part=RL165909 method=description confidence=0.9 review=True flags=['missing_quantity', 'needs_human_review'] note='Quantity could not be reliably identified.'
