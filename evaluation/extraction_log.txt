@@ -1,0 +1,120 @@
+RFQ extraction log
+
+RFQ rfq_01_email
+rfq_01_email: extraction started for format email
+rfq_01_email: preserved non-item email text: Hi team,
+rfq_01_email: preserved non-item email text: Can you quote the following for our Tempe shop? Need it by Friday if possible.
+rfq_01_email: preserved non-item email text: Thanks,
+rfq_01_email: preserved non-item email text: Luis Ortega
+rfq_01_email: preserved non-item email text: Purchasing, Mesa Fabrication
+rfq_01_email: preserved non-item email text: (480) 555-0142
+rfq_01_email: line 1 extracted: 20 ea 6204-2RS bearings
+rfq_01_email: line 2 extracted: 10 A42 v-belts
+rfq_01_email: line 3 extracted: RL159429 x 3
+rfq_01_email: line 4 extracted: 1/2-13 x 2" grade 8 hex bolts, 2 boxes
+rfq_01_email: line 5 flagged ['contextual_reference', 'needs_human_review']: Same grease cartridges as last order, 2 cases
+rfq_01_email: extracted 5 lines and 6 non-item rows
+  line 1: as_written='20 ea 6204-2RS bearings' description='20 ea 6204-2RS bearings' quantity=20.0 unit=EA flags=[] note=None
+  line 2: as_written='10 A42 v-belts' description='10 A42 v-belts' quantity=10.0 unit=None flags=[] note=None
+  line 3: as_written='RL159429 x 3' description='RL159429 x 3' quantity=3.0 unit=None flags=[] note=None
+  line 4: as_written='1/2-13 x 2" grade 8 hex bolts, 2 boxes' description='1/2-13 x 2" grade 8 hex bolts, 2 boxes' quantity=2.0 unit=BX flags=[] note=None
+  line 5: as_written='Same grease cartridges as last order, 2 cases' description='Same grease cartridges as last order, 2 cases' quantity=2.0 unit=CS flags=['contextual_reference', 'needs_human_review'] note='Contextual reference cannot be resolved from this RFQ alone.'
+  non_item: Hi team,
+  non_item: Can you quote the following for our Tempe shop? Need it by Friday if possible.
+  non_item: Thanks,
+  non_item: Luis Ortega
+  non_item: Purchasing, Mesa Fabrication
+  non_item: (480) 555-0142
+
+RFQ rfq_02_clearwater
+rfq_02_clearwater: extraction started for format pdf
+rfq_02_clearwater: preserved non-item PDF text: Clearwater Bottling Co.
+rfq_02_clearwater: preserved non-item PDF text: 2210 Industrial Pkwy, Springfield, MO 65803
+rfq_02_clearwater: preserved non-item PDF text: REQUEST FOR QUOTATION RFQ #: CB-RFQ-2026-0418 Date: 10/06/2026 Reply by: 10/09/2026
+rfq_02_clearwater: preserved non-item PDF text: To: Ridgeline Industrial Supply. Part numbers below are from our current supplier (Apex Industrial).
+rfq_02_clearwater: preserved non-item PDF text: Equivalent items acceptable; please note any substitutions.
+rfq_02_clearwater: preserved non-item PDF text: Line Supplier Part # Description Qty UOM
+rfq_02_clearwater: line 1 extracted: APX-BB-6206ZZ Ball bearing 6206 ZZ shielded
+rfq_02_clearwater: line 2 extracted: APX-VB-B55 V-belt B55
+rfq_02_clearwater: line 3 extracted: APX-HF-JIC08-90 JIC -08 x 1/2 NPT 90 elbow
+rfq_02_clearwater: line 4 extracted: APX-FL-HE10 Hyd. return element 10 micron cellulose
+rfq_02_clearwater: line 5 extracted: APX-GL-A4-L Cut resistant glove A4, Large
+rfq_02_clearwater: line 6 extracted: APX-BV-SS100 1" ball valve, 316 SS, full port
+rfq_02_clearwater: preserved non-item PDF text: Ship to: Plant 1 receiving dock. Terms per contract. Buyer: Karen Ellis,
+rfq_02_clearwater: preserved non-item PDF text: kellis@clearwaterbottling.example
+rfq_02_clearwater: extracted 6 lines and 8 non-item rows
+  line 1: as_written='APX-BB-6206ZZ Ball bearing 6206 ZZ shielded' description='Ball bearing 6206 ZZ shielded' quantity=12.0 unit=EA flags=[] note=None
+  line 2: as_written='APX-VB-B55 V-belt B55' description='V-belt B55' quantity=4.0 unit=EA flags=[] note=None
+  line 3: as_written='APX-HF-JIC08-90 JIC -08 x 1/2 NPT 90 elbow' description='JIC -08 x 1/2 NPT 90 elbow' quantity=25.0 unit=EA flags=[] note=None
+  line 4: as_written='APX-FL-HE10 Hyd. return element 10 micron cellulose' description='Hyd. return element 10 micron cellulose' quantity=6.0 unit=EA flags=[] note=None
+  line 5: as_written='APX-GL-A4-L Cut resistant glove A4, Large' description='Cut resistant glove A4, Large' quantity=12.0 unit=PR flags=[] note=None
+  line 6: as_written='APX-BV-SS100 1" ball valve, 316 SS, full port' description='1" ball valve, 316 SS, full port' quantity=3.0 unit=EA flags=[] note=None
+  non_item: Clearwater Bottling Co.
+  non_item: 2210 Industrial Pkwy, Springfield, MO 65803
+  non_item: REQUEST FOR QUOTATION RFQ #: CB-RFQ-2026-0418 Date: 10/06/2026 Reply by: 10/09/2026
+  non_item: To: Ridgeline Industrial Supply. Part numbers below are from our current supplier (Apex Industrial).
+  non_item: Equivalent items acceptable; please note any substitutions.
+  non_item: Line Supplier Part # Description Qty UOM
+  non_item: Ship to: Plant 1 receiving dock. Terms per contract. Buyer: Karen Ellis,
+  non_item: kellis@clearwaterbottling.example
+
+RFQ rfq_03_tricounty
+rfq_03_tricounty: extraction started for format excel
+rfq_03_tricounty: line 1 extracted: NF-220418 3/4 brass ball valve FP
+rfq_03_tricounty: line 2 extracted: NF-220420 1" brass ball valve FP
+rfq_03_tricounty: line 3 flagged ['contextual_reference']: same as above but 1/2"
+rfq_03_tricounty: line 4 extracted: NF-118203 2" flange gasket 150#
+rfq_03_tricounty: line 5 extracted: NF-118204 3" flange gasket 150#
+rfq_03_tricounty: line 6 extracted: NF-310077 AW46 hyd oil 5 gal
+rfq_03_tricounty: line 7 extracted: NF-505512 20x20x2 pleated filter MERV 8
+rfq_03_tricounty: line 8 extracted: NF-999120 Chlorine residual test kit
+rfq_03_tricounty: preserved non-item row: Deliver to Plant 2, 4100 County Rd 9. Dock closes 2pm.
+rfq_03_tricounty: extracted 8 lines and 3 non-item rows
+  line 1: as_written='NF-220418 3/4 brass ball valve FP' description='3/4 brass ball valve FP' quantity=15.0 unit=EA flags=[] note=None
+  line 2: as_written='NF-220420 1" brass ball valve FP' description='1" brass ball valve FP' quantity=10.0 unit=EA flags=[] note=None
+  line 3: as_written='same as above but 1/2"' description='same as above but 1/2"' quantity=10.0 unit=EA flags=['contextual_reference'] note='same spec as line 2; Contextual reference to previous line: NF-220420 1" brass ball valve FP'
+  line 4: as_written='NF-118203 2" flange gasket 150#' description='2" flange gasket 150#' quantity=40.0 unit=EA flags=[] note=None
+  line 5: as_written='NF-118204 3" flange gasket 150#' description='3" flange gasket 150#' quantity=40.0 unit=EA flags=[] note='1/16 thk'
+  line 6: as_written='NF-310077 AW46 hyd oil 5 gal' description='AW46 hyd oil 5 gal' quantity=6.0 unit=PAIL flags=[] note=None
+  line 7: as_written='NF-505512 20x20x2 pleated filter MERV 8' description='20x20x2 pleated filter MERV 8' quantity=4.0 unit=CS flags=[] note='cs of 12'
+  line 8: as_written='NF-999120 Chlorine residual test kit' description='Chlorine residual test kit' quantity=2.0 unit=EA flags=[] note='if available'
+  non_item: Tri-County Water District - Request for Quotation
+  non_item: Bid # TCWD-26-117    Responses due 10/20/2026    Contact: R. Haines, (217) 555-0190
+  non_item: Deliver to Plant 2, 4100 County Rd 9. Dock closes 2pm.
+
+RFQ rfq_04_handwritten
+rfq_04_handwritten: extraction started for format image
+rfq_04_handwritten: image marked as stub; OCR was not performed
+  line 1: as_written='handwritten image RFQ' description=None quantity=None unit=None flags=['stub'] note='Handwritten image requires manual preview. OCR was not performed. Unsupported image preview required: handwritten or image RFQs need manual preview. OCR has not been performed.'
+
+RFQ rfq_05_forwarded_chain
+rfq_05_forwarded_chain: extraction started for format email
+rfq_05_forwarded_chain: preserved non-item email text: Rick, before I send to Ridgeline, does this look right?
+rfq_05_forwarded_chain: line 1 extracted: 3 HP TEFC motor, 1800 rpm, 3 phase - qty 2
+rfq_05_forwarded_chain: line 2 extracted: 2" flange gaskets 150# - qty 20
+rfq_05_forwarded_chain: line 3 extracted: food grade grease cartridges - 3 cases
+rfq_05_forwarded_chain: extracted 3 lines and 1 non-item rows
+  line 1: as_written='3 HP TEFC motor, 1800 rpm, 3 phase - qty 2' description='3 HP TEFC motor, 1800 rpm, 3 phase - qty 2' quantity=2.0 unit=None flags=[] note='Later instruction changes the motor from 3 HP to 5 HP. Original line text is preserved.'
+  line 2: as_written='2" flange gaskets 150# - qty 20' description='2" flange gaskets 150# - qty 20' quantity=40.0 unit=None flags=[] note='Later instruction changes the gasket quantity to 40. Original line text is preserved.'
+  line 3: as_written='food grade grease cartridges - 3 cases' description='food grade grease cartridges - 3 cases' quantity=3.0 unit=CS flags=[] note=None
+  non_item: Rick, before I send to Ridgeline, does this look right?
+
+RFQ rfq_06_messy
+rfq_06_messy: extraction started for format email
+rfq_06_messy: preserved non-item email text: need asap for the crusher rebuild:
+rfq_06_messy: preserved non-item email text: sent from my phone
+rfq_06_messy: line 1 extracted: bolts 3/8 x 1 1/2 gr5 - 300 (we usually get boxes)
+rfq_06_messy: line 2 flagged ['missing_quantity', 'needs_human_review']: nitrile gloves L - a few boxes
+rfq_06_messy: line 3 extracted: NF-778812 x 4 (whatever you have thats equivalent)
+rfq_06_messy: line 4 extracted: 6205 bearings sealed qty 24
+rfq_06_messy: line 5 extracted: forklift tires 18x7-8 x4
+rfq_06_messy: line 6 flagged ['missing_quantity', 'needs_human_review']: o-rings 214 buna
+rfq_06_messy: extracted 6 lines and 2 non-item rows
+  line 1: as_written='bolts 3/8 x 1 1/2 gr5 - 300 (we usually get boxes)' description='bolts 3/8 x 1 1/2 gr5 - 300 (we usually get boxes)' quantity=300.0 unit=BX flags=[] note=None
+  line 2: as_written='nitrile gloves L - a few boxes' description='nitrile gloves L - a few boxes' quantity=None unit=BX flags=['missing_quantity', 'needs_human_review'] note='Quantity is not a reliable number and was left empty.'
+  line 3: as_written='NF-778812 x 4 (whatever you have thats equivalent)' description='NF-778812 x 4 (whatever you have thats equivalent)' quantity=4.0 unit=None flags=[] note=None
+  line 4: as_written='6205 bearings sealed qty 24' description='6205 bearings sealed qty 24' quantity=24.0 unit=None flags=[] note=None
+  line 5: as_written='forklift tires 18x7-8 x4' description='forklift tires 18x7-8 x4' quantity=4.0 unit=None flags=[] note=None
+  line 6: as_written='o-rings 214 buna' description='o-rings 214 buna' quantity=None unit=None flags=['missing_quantity', 'needs_human_review'] note='Quantity could not be reliably identified.'
+  non_item: need asap for the crusher rebuild:
+  non_item: sent from my phone

@@ -1,3 +1,4 @@
+
 part_number,description,category,unit,list_price,status,replaced_by,primary_warehouse
 RL183810,"Deep groove ball bearing 6201-2RS, rubber sealed both sides",Bearings,EA,6.10,active,,DAL
 RL103278,"Deep groove ball bearing 6201-ZZ, metal shielded both sides",Bearings,EA,5.79,active,,ATL
@@ -139,7 +140,8 @@ RL146438,"Safety glasses, clear anti-fog lens, ANSI Z87.1+",Safety,EA,3.40,activ
 RL153883,"Earplugs, foam, NRR 32, corded, box of 100 pairs",Safety,BX,39.00,active,,PHX
 RL195561,"Lithium complex grease, NLGI #2, 14 oz cartridge, case of 10",Lubrication,CS,72.00,active,,DAL
 RL188259,"Lithium complex grease, NLGI #2, 14 oz cartridge",Lubrication,EA,8.10,active,,ATL
-RL184696,"Food-grade H1 grease, NLGI #2, 14 oz cartridge, case of 10",Lubrication,CS,118.00,active,,DAL
+RL184696,"Food-grade H1 
+, NLGI #2, 14 oz cartridge, case of 10",Lubrication,CS,118.00,active,,DAL
 RL107944,"Hydraulic oil AW 46, 5 gallon pail",Lubrication,EA,96.00,active,,PHX
 RL195448,"Gear oil ISO 220, 5 gallon pail",Lubrication,EA,121.00,active,,PHX
 RL114322,"Gasket, flange, 1/2 in, 150 lb, non-asbestos fiber, 1/16 in thick",Sealing,EA,1.10,active,,DAL

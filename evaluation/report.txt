@@ -1,0 +1,46 @@
+Ridgeline quote desk evaluation
+threshold: 0.8
+extraction_accuracy: 1.000
+match_precision: 1.000
+match_recall: 1.000
+line_accuracy: 1.000
+customer_accuracy: 1.000
+correct_lines: 19/19
+passed: True
+
+Keyed line comparison
+rfq | line | qty | unit | part | method | flags | result
+rfq_01_email | 1 | 20 vs 20 ok | EA vs EA ok | RL171482 vs RL171482 ok | description vs description ok | [] vs [] ok | PASS | 20 ea 6204-2RS bearings
+rfq_01_email | 2 | 10 vs 10 ok | EA vs EA ok | RL112676 vs RL112676 ok | description vs description ok | [] vs [] ok | PASS | 10 A42 v-belts
+rfq_01_email | 3 | 3 vs 3 ok | BX vs BX ok | RL159429 vs RL159429 ok | ridgeline_part_number vs ridgeline_part_number ok | [] vs [] ok | PASS | RL159429 x 3
+rfq_01_email | 4 | 2 vs 2 ok | BX vs BX ok | RL165435 vs RL165435 ok | description vs description ok | [] vs [] ok | PASS | 1/2-13 x 2" grade 8 hex bolts, 2 boxes
+rfq_01_email | 5 | 2 vs 2 ok | CS vs CS ok | None vs None ok | None vs None ok | ['needs_human_review'] vs ['needs_human_review'] ok | PASS | Same grease cartridges as last order, 2 cases
+rfq_02_clearwater | 1 | 12 vs 12 ok | EA vs EA ok | RL178907 vs RL178907 ok | cross_reference vs cross_reference ok | [] vs [] ok | PASS | APX-BB-6206ZZ
+rfq_02_clearwater | 2 | 4 vs 4 ok | EA vs EA ok | RL125203 vs RL125203 ok | cross_reference vs cross_reference ok | [] vs [] ok | PASS | APX-VB-B55
+rfq_02_clearwater | 3 | 25 vs 25 ok | EA vs EA ok | RL120374 vs RL120374 ok | cross_reference vs cross_reference ok | ['discontinued_replaced'] vs ['discontinued_replaced'] ok | PASS | APX-HF-JIC08-90
+rfq_02_clearwater | 4 | 6 vs 6 ok | EA vs EA ok | RL194646 vs RL194646 ok | description vs description ok | [] vs [] ok | PASS | APX-FL-HE10
+rfq_02_clearwater | 5 | 12 vs 12 ok | PR vs PR ok | RL131850 vs RL131850 ok | cross_reference vs cross_reference ok | [] vs [] ok | PASS | APX-GL-A4-L
+rfq_02_clearwater | 6 | 3 vs 3 ok | EA vs EA ok | RL185180 vs RL185180 ok | cross_reference vs cross_reference ok | [] vs [] ok | PASS | APX-BV-SS100
+rfq_03_tricounty | 1 | 15 vs 15 ok | EA vs EA ok | RL134741 vs RL134741 ok | cross_reference vs cross_reference ok | [] vs [] ok | PASS | NF-220418 3/4 brass ball valve FP
+rfq_03_tricounty | 2 | 10 vs 10 ok | EA vs EA ok | RL179507 vs RL179507 ok | cross_reference vs cross_reference ok | [] vs [] ok | PASS | NF-220420 1" brass ball valve FP
+rfq_03_tricounty | 3 | 10 vs 10 ok | EA vs EA ok | RL172063 vs RL172063 ok | description vs description ok | [] vs [] ok | PASS | same as above but 1/2"
+rfq_03_tricounty | 4 | 40 vs 40 ok | EA vs EA ok | RL118373 vs RL118373 ok | cross_reference vs cross_reference ok | [] vs [] ok | PASS | NF-118203 2" flange gasket 150#
+rfq_03_tricounty | 5 | 40 vs 40 ok | EA vs EA ok | RL124050 vs RL124050 ok | cross_reference vs cross_reference ok | [] vs [] ok | PASS | NF-118204 3" flange gasket 150#
+rfq_03_tricounty | 6 | 6 vs 6 ok | EA vs EA ok | RL107944 vs RL107944 ok | cross_reference vs cross_reference ok | [] vs [] ok | PASS | NF-310077 AW46 hyd oil 5 gal
+rfq_03_tricounty | 7 | 4 vs 4 ok | CS vs CS ok | RL149009 vs RL149009 ok | cross_reference vs cross_reference ok | [] vs [] ok | PASS | NF-505512 20x20x2 pleated filter MERV 8
+rfq_03_tricounty | 8 | 2 vs 2 ok | EA vs EA ok | None vs None ok | None vs None ok | ['not_carried'] vs ['not_carried'] ok | PASS | NF-999120 Chlorine residual test kit
+
+Unkeyed outputs
+rfq_04_handwritten | customer None | lines 1 | review 1 | parts [None]
+  1: handwritten image RFQ | qty None None | None | None | flags ['stub']
+rfq_05_forwarded_chain | customer C1009 | lines 3 | review 0 | parts ['RL110322', 'RL118373', 'RL184696']
+  1: 5 HP TEFC motor, 1800 rpm, 3 phase - qty 2 | qty 2 EA | RL110322 | description | flags []
+  2: 2" flange gaskets 150# - qty 20 | qty 40 EA | RL118373 | description | flags []
+  3: food grade grease cartridges - 3 cases | qty 3 CS | RL184696 | description | flags []
+rfq_06_messy | customer C1008 | lines 6 | review 3 | parts ['RL142504', 'RL153354', None, 'RL104165', None, 'RL165909']
+  1: bolts 3/8 x 1 1/2 gr5 - 300 (we usually get boxes) | qty 300 BX | RL142504 | description | flags []
+  2: nitrile gloves L - a few boxes | qty None BX | RL153354 | description | flags ['needs_human_review']
+  3: NF-778812 x 4 (whatever you have thats equivalent) | qty 4 None | None | None | flags ['needs_human_review']
+  4: 6205 bearings sealed qty 24 | qty 24 EA | RL104165 | description | flags []
+  5: forklift tires 18x7-8 x4 | qty 4 None | None | None | flags ['not_carried']
+  6: o-rings 214 buna | qty None PK | RL165909 | description | flags []

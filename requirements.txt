@@ -1,0 +1,10 @@
+# Runtime
+pydantic>=2.6,<3
+python-dotenv>=1.0,<2
+
+# RFQ source formats used by the assessment inputs
+pypdf>=4.0,<6
+openpyxl>=3.1,<4
+
+# Tests
+pytest>=8.0,<9

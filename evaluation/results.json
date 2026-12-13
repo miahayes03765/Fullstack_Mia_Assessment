@@ -1,0 +1,13 @@
+{
+  "threshold": 0.8,
+  "extraction_accuracy": 1.0,
+  "match_precision": 1.0,
+  "match_recall": 1.0,
+  "additional_metrics": {
+    "line_accuracy": 1.0,
+    "customer_accuracy": 1.0,
+    "keyed_lines": 19,
+    "correct_lines": 19,
+    "passed": true
+  }
+}
